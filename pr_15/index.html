@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+<main class="card">
+    <p class="brand">COMMUNITY</p>
+    <h1>Створити акаунт</h1>
+    <p class="subtitle">Приєднуйся до нашої команди</p>
+    <form id="register-form" novalidate>
+        <div class="field">
+            <label>Ім'я користувача</label>
+            <input id="username" name="username" type="text" required placeholder="Наприклад, Катя">
+            <small id="username-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label>Електронна пошта</label>
+            <input id="email" name="username" type="text" required placeholder="example@gmail.com">
+            <small id="email-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label>Пароль</label>
+            <div class = "password-row">
+                <input id="password" name = "password" type = "password" required placeholder="Мінімум 8 символів">
+                <button id="toggle-button" class="toggle" type="button">👁️</button>
+            </div>
+            <small id="password-error" class="error"></small>
+
+            <div class="strength-track"><div id="strength-bar"></div></div>
+            <small id="strength-text">Надійність пароля</small>
+
+        </div>
+
+        <div class="field">
+            <label>Повторіть пароль</label>
+            <input id="confirm-password" name="confirm-password" type="password" required placeholder="Введіть пароль повторно">
+            <small id="confirm-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label class="terms"><input id="terms" type="checkbox">Погоджуюсь на відправку даних</label>
+            <small id="terms-error" class="error"></small>
+        </div>
+
+        <button type="submit" class="submit">Зареєструватися</button>
+        <p id="result"></p>
+    </form>
+</main>
+
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
