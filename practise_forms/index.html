@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>WhiteBIT: заявка на реєстрацію акаунту</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="box">
+    <h1>WhiteBIT: Заявка на акаунт біржі</h1>
+    <p class="desc">Заповни форму для подання заявки на створення профілю та вкажи свій улюблений актив.</p>
+
+    <form id="whitebit-form" novalidate>
+        <div class="field">
+            <label for="username">Ім'я користувача</label>
+            <input id="username" type="text" placeholder="Наприклад, Катерина">
+            <small id="username-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label for="email">Електронна пошта</label>
+            <input id="email" type="text" placeholder="user@example.com">
+            <small id="email-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label for="asset">Улюблений актив</label>
+            <input id="asset" type="text" placeholder="Наприклад, BTC, ETH або SOL">
+            <small id="asset-error" class="error"></small>
+        </div>
+
+        <div class="field">
+            <label for="code">Код заявки <span class="hint">(приклад: WB16)</span></label>
+            <input id="code" type="text" maxlength="4" placeholder="WB16">
+            <small id="code-error" class="error"></small>
+        </div>
+
+        <div class="field check-field">
+            <label class="check-label">
+                <input id="agree" type="checkbox">
+                Погоджуюся з правилами роботи біржі та умовами користування
+            </label>
+            <small id="agree-error" class="error"></small>
+        </div>
+
+        <button type="submit" class="btn">Відправити заявку на біржу</button>
+    </form>
+
+    <div id="messages" class="messages">
+        <p id="result"></p>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
